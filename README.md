@@ -1,0 +1,1 @@
+# 50ema-pullback-then-punch-a-trade-1hr-time-frame-buy-or-sell-signal-trade
